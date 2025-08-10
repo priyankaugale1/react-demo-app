@@ -11,9 +11,9 @@ function App() {
 
   return (
     <>
-      {/* <LoginButton/>
-      <Profile/> */}
-      {/* <LogoutButton/> */}
+      <LoginButton/>
+      <Profile/> 
+     <LogoutButton/>
       <h2>Hello World</h2>
       
     </>
