@@ -14,7 +14,7 @@ function App() {
       {/* <LoginButton/>
       <Profile/> */}
       {/* <LogoutButton/> */}
-      <h2>Hello</h2>
+      <h2>Hello World</h2>
       
     </>
   )
